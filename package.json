@@ -1,5 +1,9 @@
 {
   "name": "pemetery-saas",
+  "engines": {
+    "node": ">=26.15.0",
+    "npm": ">=11.21.3"
+  },
   "private": true,
   "version": "0.0.0",
   "type": "module",
